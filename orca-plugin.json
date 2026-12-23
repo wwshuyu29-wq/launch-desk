@@ -1,0 +1,39 @@
+{
+  "manifestVersion": 2,
+  "id": "launch-desk",
+  "name": "Launch Desk",
+  "version": "1.0.0",
+  "description": "Last-mile deliverable review and multi-channel launch desk for Orca: 2D asset-by-channel matrix, local video/image review with one-tap diagnostic tags, timestamped agent revision briefs, customizable channels, daily stockout alerts, and spark pool.",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Launch Desk Orca plugin: 2D deliverable-by-channel matrix, local video review with timestamped diagnostic tags, and daily stockout alerts."
+  },
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "panels": [
+      {
+        "id": "launch-desk",
+        "title": "Launch Desk",
+        "icon": "activity",
+        "entry": "panel/index.html"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "agent:read"
+    },
+    {
+      "kind": "storage:own"
+    }
+  ]
+}

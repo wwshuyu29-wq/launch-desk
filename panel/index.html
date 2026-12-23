@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Launch Desk</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="panel">
+    <header class="hdr">
+      <div class="hdr-l">
+        <button class="preset-btn" id="presetBtn" type="button">
+          <span class="brand-dot"></span>
+          <span id="presetLabel">Creator Ops</span>
+          <span class="chev">▾</span>
+        </button>
+        <div class="popover left-pop" id="presetMenu" hidden></div>
+      </div>
+      <div class="hdr-tools">
+        <button class="ico-btn" id="searchToggleBtn" type="button" title="Search" aria-label="Search">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button class="ico-btn" id="addAssetBtn" type="button" title="New deliverable" aria-label="New deliverable">+</button>
+        <button class="ico-btn" id="menuBtn" type="button" title="More" aria-label="More">⋯</button>
+        <div class="popover" id="moreMenu" hidden>
+          <button class="pop-item" id="mManage" type="button"></button>
+          <div class="pop-sep"></div>
+          <button class="pop-item" id="mTheme" type="button"></button>
+          <button class="pop-item" id="mLang" type="button"></button>
+          <div class="pop-sep"></div>
+          <button class="pop-item" id="mExport" type="button"></button>
+          <button class="pop-item" id="mImport" type="button"></button>
+          <div class="pop-sep"></div>
+          <button class="pop-item danger" id="mReset" type="button"></button>
+        </div>
+      </div>
+    </header>
+
+    <div class="search-wrap" id="searchWrap" hidden>
+      <input id="searchIn" class="search-in" type="text" />
+      <button class="ico-btn" id="searchClearBtn" type="button" style="font-size:13px;">✕</button>
+    </div>
+
+    <div class="ribbon" id="ribbon"></div>
+    <nav class="tabs" id="tabs"></nav>
+    <main class="body" id="mainView"></main>
+
+    <footer class="foot">
+      <span class="foot-l" id="footStatus"><span class="dot d-todo"></span><span>Idle</span></span>
+      <button class="foot-btn" id="copyCheckinBtn" type="button"></button>
+    </footer>
+  </div>
+
+  <input type="file" id="jsonImportIn" accept="application/json,.json" hidden />
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
