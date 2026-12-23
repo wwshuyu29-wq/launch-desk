@@ -27,6 +27,13 @@ They leave one huge gap open **after your agents finish a deliverable**:
 | Know what needs posting today | Manual memory | **Daily stockout alerts** + suggested unpublished inventory |
 | Works with any tool/stack | Platform-specific | **Universal Markdown check-in** for Notion, Linear, Airtable, Slack, Feishu, Obsidian, or any Orca Bot |
 
+## What's New in v1.1.0
+
+- **Tactile Matte Studio Deck** — Dieter Rams / OP-1 inspired header readout (`01/04 SHIPPED`, `OPEN CH`, `EDITS`) with a segmented hardware LED strip.
+- **2D LED Routing Matrix (`List` / `Grid` toggle)** — switch from compact list rows to an interactive pad grid (`SA / SB / YT / CR / NL / X`): glowing green = shipped, bordered square = queued, dashed = off. Click any pad to cycle state in one tap.
+- **True Aspect-Ratio Media Frames** — instant visual format miniatures (`16:9`, `9:16`, `3:4` stacked cards, `DOC` editorial sheet, `REL` release badge) right beside every deliverable.
+- **Broadcast Timecode Review Console** — amber mono timecode readout (`00:12`) and an interactive cue-marker rail beneath the player; click any glowing orange pin to jump straight back to that frame.
+
 ## Features
 
 - **2D Deliverable × Channel Matrix** — filter by `All / Pending / Partial / Shipped / Notes` plus instant search. Toggle individual channel pills right on each row.
