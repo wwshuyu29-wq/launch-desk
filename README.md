@@ -27,6 +27,19 @@ They leave one huge gap open **after your agents finish a deliverable**:
 | Know what needs posting today | Manual memory | **Daily stockout alerts** + suggested unpublished inventory |
 | Works with any tool/stack | Platform-specific | **Universal Markdown check-in** for Notion, Linear, Airtable, Slack, Feishu, Obsidian, or any Orca Bot |
 
+## What's New in v1.2.0
+
+Built directly from real multi-channel creator & ops workflows — replacing cryptic jargon with clarity:
+
+- **Channel Runway Days (`0d / 1d / 3d`)** — see at a glance which channels are about to run dry (`<2d` red, `2–4d` amber, `≥5d` green), with smart anti-duplicate stock suggestions.
+- **20-Second Ready-to-Post Kit** — stage each asset's `Draft / Review / Revise / Ready` state, version tag (`v1 / v2`), caption + hashtags (`Copy caption`), and local file path / Drive / Canva link (`Copy path`) right inside the review drawer.
+- **Bulk Paste Import + AI Sync Prompt** — paste any bulleted list straight from your agent to create deliverables in 1 second (`zero extra permissions`), plus a one-click prompt to teach any bot your exact format.
+- **7-Day Posting Streak & Weekly Report** — clicking **Archive & new day** saves today's output into a 7-day bar chart and exports a crisp Markdown weekly summary.
+
+<p align="center">
+  <img src="./assets/demo.gif" width="380" alt="Launch Desk interactive demo" />
+</p>
+
 ## What's New in v1.1.0
 
 - **Tactile Matte Studio Deck** — Dieter Rams / OP-1 inspired header readout (`01/04 SHIPPED`, `OPEN CH`, `EDITS`) with a segmented hardware LED strip.

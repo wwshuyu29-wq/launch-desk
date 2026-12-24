@@ -2,13 +2,13 @@
   "manifestVersion": 2,
   "id": "launch-desk",
   "name": "Launch Desk",
-  "version": "1.1.0",
-  "description": "Studio-grade deliverable review and multi-channel launch desk for Orca: interactive 2D LED matrix grid, aspect-ratio format frames, local video/image timeline cue review, customizable channels, daily stockout alerts, and spark pool.",
+  "version": "1.2.0",
+  "description": "Multi-channel deliverable review and launch desk for Orca: runway days per channel, 2D LED routing matrix, ready-to-post copy & local video review kit, bulk paste import with AI sync prompt, and 7-day posting streak.",
   "license": "MIT",
   "icon": "assets/icon.png",
   "cover": {
     "path": "assets/cover.png",
-    "alt": "Launch Desk v1.1: tactile 2D channel LED matrix, aspect-ratio media frames, and studio timecode review console for Orca."
+    "alt": "Launch Desk v1.2: channel runway alerts, 2D LED matrix, ready-to-post review kit, bulk import, and 7-day streak for Orca."
   },
   "engines": {
     "orca": ">=1.4.246"
